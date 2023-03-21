@@ -9,6 +9,7 @@
 - The current database is Mongodb.
       **Ans** : We can check on the database to be on Mongodb or move to Dynamodb.
 ***
+
 **Open questions**
 
 - what are the features that are yet to be developed?
@@ -40,6 +41,7 @@
 - https://www.atlassian.com/continuous-delivery/principles/feature-flags
 
 ***
+
 ### MOM: Sync with Gaurav 7th March 2023
 1. How user management is handled, explore that. 
 **Ans** : we have [user model ](https://github.com/Real-Dev-Squad/website-data-models/tree/main/users), we can use that.
@@ -69,6 +71,7 @@ Shared disk 1 GB
      **Ans**. How feature flag can be created -> from [dashboard site](https://dashboard.realdevsquad.com/) by super_user 
                    The feature flag would be accessed by consumer to check if the user is authorised to use the feature. 
 *** 
+
 ### MOM: Sync 11th March 2023
 
 1. Check on the user API, do we have an API that returns the users belonging to a group (This is for version-2)
