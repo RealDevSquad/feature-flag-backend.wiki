@@ -48,6 +48,7 @@
     'flagId': string,
     'userId': string,
     'enabled': boolean
+    'enabledAt': timestamp
 }
 ```
 ***
