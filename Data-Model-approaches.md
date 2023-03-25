@@ -7,7 +7,7 @@
     "flagName": string,
     "createdAt": number,
     "createdBy": string,
-    "deletedAt": number,
+    "deactivatedAt": number,
     "description": string
 }
 ```
